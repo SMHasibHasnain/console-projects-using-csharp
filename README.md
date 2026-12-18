@@ -70,3 +70,7 @@ If you like this repo:
 
 > "The best way to learn programming is by building real projects."
 
+---
+
+Built by [S M Hasib Hasnain](https://hasibhasnain.com) — junior backend developer in Dhaka.
+More of my writing: [hasibhasnain.com/writing](https://hasibhasnain.com/writing/)
